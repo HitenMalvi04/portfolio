@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hiten Malvi — Junior SOC / SIEM Analyst &amp; DevSecOps Specialist</title>
-  <meta name="description" content="Portfolio of Hiten Malvi: Splunk Core Certified Power User, Junior SOC/SIEM Analyst, DevSecOps Engineer specializing in AI security, SBOM vulnerability pipelines, and cloud defense.">
-  
+  <title>Hiten Malvi — SOC / SIEM Analyst &amp; DevSecOps Specialist</title>
+  <meta name="description"
+    content="Portfolio of Hiten Malvi: Splunk Core Certified Power User, SOC/SIEM Analyst, DevSecOps Engineer specializing in AI security, SBOM vulnerability pipelines, and cloud defense.">
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
   <style>
     :root {
       --bg: #fcfbf9;
@@ -58,7 +62,9 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    img, video, iframe {
+    img,
+    video,
+    iframe {
       max-width: 100%;
     }
 
@@ -68,9 +74,13 @@
       padding: 0 32px;
     }
 
-    h1, h2, h3, .font-serif {
+    h1,
+    h2,
+    h3,
+    .font-serif {
       font-family: 'Playfair Display', Georgia, serif;
     }
+
     .font-mono {
       font-family: 'JetBrains Mono', monospace;
     }
@@ -87,24 +97,28 @@
       gap: 16px;
       text-align: center;
     }
+
     .top-badge-bar a {
       color: #f8fafc;
       text-decoration: underline;
       font-weight: 600;
       transition: color 0.2s;
     }
+
     .top-badge-bar a:hover {
       color: #ff9078;
     }
+
     .status-indicator {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(255,255,255,0.1);
+      background: rgba(255, 255, 255, 0.1);
       padding: 4px 12px;
       border-radius: var(--radius-full);
       font-weight: 500;
     }
+
     .status-dot {
       width: 7px;
       height: 7px;
@@ -124,18 +138,21 @@
       border-bottom: 1px solid var(--border);
       transition: all 0.3s ease;
     }
+
     nav.nav-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
       height: 80px;
     }
+
     .logo-link {
       text-decoration: none;
       display: flex;
       align-items: center;
       gap: 12px;
     }
+
     .logo-avatar {
       width: 44px;
       height: 44px;
@@ -143,6 +160,7 @@
       object-fit: cover;
       border: 2px solid var(--navy);
     }
+
     .logo-text {
       font-family: 'Playfair Display', serif;
       font-size: 22px;
@@ -150,6 +168,7 @@
       color: var(--navy);
       letter-spacing: -0.5px;
     }
+
     .logo-sub {
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 11px;
@@ -167,6 +186,7 @@
       list-style: none;
       align-items: center;
     }
+
     .nav-links a {
       color: var(--text-muted);
       text-decoration: none;
@@ -174,6 +194,7 @@
       font-size: 14.5px;
       transition: color 0.2s;
     }
+
     .nav-links a:hover {
       color: var(--coral);
     }
@@ -183,6 +204,7 @@
       align-items: center;
       gap: 14px;
     }
+
     .btn-resume {
       display: inline-flex;
       align-items: center;
@@ -197,6 +219,7 @@
       transition: all 0.25s;
       box-shadow: 0 4px 14px rgba(15, 23, 42, 0.15);
     }
+
     .btn-resume:hover {
       background: var(--coral);
       transform: translateY(-2px);
@@ -218,6 +241,7 @@
       z-index: 1001;
       transition: all 0.25s ease;
     }
+
     .mobile-menu-toggle span {
       display: block;
       width: 100%;
@@ -226,12 +250,15 @@
       border-radius: 2px;
       transition: transform 0.25s ease, opacity 0.25s ease;
     }
+
     .mobile-menu-toggle.active span:nth-child(1) {
       transform: translateY(7px) rotate(45deg);
     }
+
     .mobile-menu-toggle.active span:nth-child(2) {
       opacity: 0;
     }
+
     .mobile-menu-toggle.active span:nth-child(3) {
       transform: translateY(-7px) rotate(-45deg);
     }
@@ -242,6 +269,7 @@
       padding: 90px 0 80px;
       overflow: hidden;
     }
+
     .hero-watermark {
       position: absolute;
       top: -20px;
@@ -269,6 +297,7 @@
     .hero-photo-wrapper {
       position: relative;
     }
+
     .hero-photo-card {
       width: 100%;
       height: 430px;
@@ -279,6 +308,7 @@
       border: 8px solid #ffffff;
       background: var(--surface-subtle);
     }
+
     .hero-photo-card img {
       width: 100%;
       height: 100%;
@@ -286,9 +316,11 @@
       display: block;
       transition: transform 0.5s ease;
     }
+
     .hero-photo-card:hover img {
       transform: scale(1.03);
     }
+
     .hero-accent-shape {
       position: absolute;
       bottom: -18px;
@@ -300,6 +332,7 @@
       border-radius: 24px;
       z-index: -1;
     }
+
     .hero-cpi-badge {
       position: absolute;
       bottom: 24px;
@@ -314,6 +347,7 @@
       gap: 10px;
       z-index: 2;
     }
+
     .hero-cpi-val {
       font-family: 'Playfair Display', serif;
       font-size: 24px;
@@ -321,6 +355,7 @@
       color: var(--coral);
       line-height: 1;
     }
+
     .hero-cpi-text {
       font-size: 11px;
       line-height: 1.25;
@@ -343,6 +378,7 @@
       letter-spacing: 1px;
       border: 1px solid rgba(224, 83, 60, 0.2);
     }
+
     .hero-role-pill svg {
       width: 16px;
       height: 16px;
@@ -356,11 +392,13 @@
       font-weight: 800;
       letter-spacing: -1px;
     }
+
     .hero h1 span.italic {
       font-style: italic;
       color: var(--coral);
       font-weight: 400;
     }
+
     .hero-lead {
       font-size: 18.5px;
       color: var(--text-muted);
@@ -376,6 +414,7 @@
       flex-wrap: wrap;
       margin-bottom: 32px;
     }
+
     .btn-primary {
       background: var(--navy);
       color: #fff;
@@ -392,11 +431,13 @@
       cursor: pointer;
       border: none;
     }
+
     .btn-primary:hover {
       background: var(--coral);
       transform: translateY(-2px);
       box-shadow: 0 8px 24px rgba(224, 83, 60, 0.3);
     }
+
     .btn-secondary {
       background: var(--surface);
       color: var(--navy);
@@ -412,6 +453,7 @@
       align-items: center;
       gap: 8px;
     }
+
     .btn-secondary:hover {
       border-color: var(--navy);
       background: #fff;
@@ -427,6 +469,7 @@
       padding-top: 14px;
       border-top: 1px solid var(--border);
     }
+
     .hero-social-strip a {
       color: var(--navy);
       text-decoration: none;
@@ -436,6 +479,7 @@
       gap: 6px;
       transition: color 0.2s;
     }
+
     .hero-social-strip a:hover {
       color: var(--coral);
     }
@@ -447,15 +491,18 @@
       border-bottom: 1px solid var(--border);
       padding: 38px 0;
     }
+
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 32px;
       text-align: center;
     }
+
     .stat-item {
       position: relative;
     }
+
     .stat-item:not(:last-child)::after {
       content: '';
       position: absolute;
@@ -465,6 +512,7 @@
       width: 1px;
       background: var(--border);
     }
+
     .stat-number {
       font-family: 'Playfair Display', serif;
       font-size: 40px;
@@ -473,9 +521,11 @@
       line-height: 1;
       margin-bottom: 8px;
     }
+
     .stat-number span {
       color: var(--coral);
     }
+
     .stat-label {
       font-size: 13.5px;
       color: var(--text-muted);
@@ -489,10 +539,12 @@
       padding: 100px 0;
       border-top: 1px solid var(--border);
     }
+
     .section-header {
       margin-bottom: 48px;
       max-width: 720px;
     }
+
     .section-eyebrow {
       font-size: 12px;
       font-weight: 800;
@@ -502,6 +554,7 @@
       margin-bottom: 10px;
       display: inline-block;
     }
+
     .section-title {
       font-size: clamp(34px, 4vw, 46px);
       color: var(--navy);
@@ -510,6 +563,7 @@
       margin-bottom: 16px;
       letter-spacing: -0.5px;
     }
+
     .section-subtitle {
       font-size: 16.5px;
       color: var(--text-muted);
@@ -533,6 +587,7 @@
       transition: border-color 0.25s ease, box-shadow 0.25s ease;
       overflow: hidden;
     }
+
     .project-accordion-card.open {
       border-color: var(--coral);
       box-shadow: var(--shadow-md);
@@ -550,21 +605,25 @@
       background: var(--surface);
       transition: background-color 0.2s ease;
     }
+
     .project-acc-header:hover {
       background: var(--surface-subtle);
     }
+
     .project-acc-header-left {
       display: flex;
       flex-direction: column;
       gap: 8px;
       flex: 1;
     }
+
     .project-acc-meta-row {
       display: flex;
       align-items: center;
       gap: 12px;
       flex-wrap: wrap;
     }
+
     .project-badge-pill {
       font-size: 11.5px;
       font-weight: 700;
@@ -575,12 +634,14 @@
       text-transform: uppercase;
       letter-spacing: 0.8px;
     }
+
     .project-acc-title {
       font-size: 26px;
       font-weight: 700;
       color: var(--navy);
       line-height: 1.25;
     }
+
     .project-acc-teaser {
       font-size: 14.5px;
       color: var(--text-muted);
@@ -601,6 +662,7 @@
       transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
       color: var(--navy);
     }
+
     .project-accordion-card.open .project-acc-toggle-icon {
       background: var(--coral);
       border-color: var(--coral);
@@ -616,12 +678,21 @@
       background: #ffffff;
       animation: fadeIn 0.3s ease;
     }
+
     .project-accordion-card.open .project-acc-body {
       display: block;
     }
+
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(-6px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(-6px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     .project-body-top {
@@ -633,11 +704,13 @@
       padding-top: 28px;
       margin-bottom: 20px;
     }
+
     .project-links-strip {
       display: flex;
       gap: 12px;
       align-items: center;
     }
+
     .btn-link-action {
       display: inline-flex;
       align-items: center;
@@ -652,16 +725,19 @@
       border: 1px solid var(--border);
       transition: all 0.2s;
     }
+
     .btn-link-action:hover {
       background: var(--navy);
       color: #fff;
       border-color: var(--navy);
     }
+
     .btn-link-action.live {
       background: var(--coral);
       color: #fff;
       border-color: var(--coral);
     }
+
     .btn-link-action.live:hover {
       background: var(--coral-hover);
     }
@@ -684,22 +760,26 @@
       border-radius: var(--radius-md);
       padding: 24px;
     }
+
     .highlight-item {
       display: flex;
       gap: 12px;
     }
+
     .highlight-icon {
       color: var(--coral);
       font-size: 18px;
       flex-shrink: 0;
       line-height: 1.4;
     }
+
     .highlight-text h5 {
       font-size: 14px;
       font-weight: 700;
       color: var(--navy);
       margin-bottom: 4px;
     }
+
     .highlight-text p {
       font-size: 13px;
       color: var(--text-muted);
@@ -712,6 +792,7 @@
       gap: 8px;
       margin-bottom: 28px;
     }
+
     .tech-pill {
       background: #ffffff;
       border: 1px solid var(--border);
@@ -733,6 +814,7 @@
       padding: 24px;
       margin-top: 24px;
     }
+
     .slider-header-bar {
       display: flex;
       justify-content: space-between;
@@ -741,6 +823,7 @@
       padding-bottom: 12px;
       border-bottom: 1px solid var(--border);
     }
+
     .slider-title-text {
       font-size: 13.5px;
       font-weight: 700;
@@ -751,17 +834,20 @@
       align-items: center;
       gap: 8px;
     }
+
     .slider-controls {
       display: flex;
       align-items: center;
       gap: 12px;
     }
+
     .slider-counter {
       font-family: 'JetBrains Mono', monospace;
       font-size: 13px;
       color: var(--text-muted);
       font-weight: 600;
     }
+
     .slider-nav-btn {
       width: 34px;
       height: 34px;
@@ -776,6 +862,7 @@
       font-size: 16px;
       transition: all 0.2s;
     }
+
     .slider-nav-btn:hover {
       background: var(--navy);
       color: #fff;
@@ -794,12 +881,14 @@
       box-shadow: var(--shadow-sm);
       position: relative;
     }
+
     .slide-item {
       display: none;
       position: relative;
       background: #000;
       text-align: center;
     }
+
     .slide-item.active {
       display: block;
       animation: fadeIn 0.35s ease;
@@ -814,6 +903,7 @@
       overflow: hidden;
       background: #0b0f19;
     }
+
     .slide-image-box img {
       width: 100%;
       height: 100%;
@@ -822,9 +912,11 @@
       display: block;
       transition: transform 0.3s ease;
     }
+
     .slide-image-box:hover img {
       transform: scale(1.02);
     }
+
     .slide-caption-bar {
       position: absolute;
       bottom: 0;
@@ -839,11 +931,12 @@
       justify-content: space-between;
       align-items: flex-end;
     }
+
     .slide-click-hint {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: rgba(255,255,255,0.25);
+      background: rgba(255, 255, 255, 0.25);
       backdrop-filter: blur(4px);
       padding: 4px 12px;
       border-radius: var(--radius-full);
@@ -858,21 +951,24 @@
       background: #000;
       width: 100%;
     }
+
     .slide-video-container video {
       width: 100%;
       max-height: 440px;
       display: block;
       outline: none;
     }
+
     .video-expand-action {
       margin-top: 10px;
       display: flex;
       justify-content: flex-end;
     }
+
     .btn-pop-video {
-      background: rgba(255,255,255,0.12);
+      background: rgba(255, 255, 255, 0.12);
       color: #fff;
-      border: 1px solid rgba(255,255,255,0.25);
+      border: 1px solid rgba(255, 255, 255, 0.25);
       padding: 6px 14px;
       border-radius: var(--radius-full);
       font-size: 12px;
@@ -882,6 +978,7 @@
       gap: 6px;
       transition: all 0.2s;
     }
+
     .btn-pop-video:hover {
       background: var(--coral);
       border-color: var(--coral);
@@ -896,6 +993,7 @@
       overflow-x: auto;
       padding-bottom: 6px;
     }
+
     .slider-thumb-dot {
       width: 58px;
       height: 42px;
@@ -909,16 +1007,19 @@
       background: #1e293b;
       position: relative;
     }
+
     .slider-thumb-dot img {
       width: 100%;
       height: 100%;
       object-fit: cover;
     }
+
     .slider-thumb-dot.active {
       border-color: var(--coral);
       opacity: 1;
       transform: scale(1.06);
     }
+
     .thumb-video-icon {
       position: absolute;
       top: 50%;
@@ -926,7 +1027,7 @@
       transform: translate(-50%, -50%);
       color: #fff;
       font-size: 14px;
-      text-shadow: 0 1px 3px rgba(0,0,0,0.8);
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
     }
 
     /* CERTIFICATIONS SECTION */
@@ -935,6 +1036,7 @@
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
       gap: 28px;
     }
+
     .cert-card-enhanced {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -947,17 +1049,20 @@
       transition: all 0.25s ease;
       position: relative;
     }
+
     .cert-card-enhanced:hover {
       transform: translateY(-4px);
       box-shadow: var(--shadow-md);
       border-color: var(--coral);
     }
+
     .cert-top {
       display: flex;
       gap: 20px;
       align-items: flex-start;
       margin-bottom: 20px;
     }
+
     .cert-badge-img {
       width: 76px;
       height: 76px;
@@ -968,6 +1073,7 @@
       border: 1px solid var(--border);
       flex-shrink: 0;
     }
+
     .cert-details-meta h4 {
       font-size: 18px;
       color: var(--navy);
@@ -975,16 +1081,19 @@
       margin-bottom: 6px;
       line-height: 1.3;
     }
+
     .cert-issuer {
       font-size: 13.5px;
       color: var(--coral);
       font-weight: 600;
       margin-bottom: 4px;
     }
+
     .cert-date {
       font-size: 12.5px;
       color: var(--text-subtle);
     }
+
     .cert-footer-actions {
       display: flex;
       gap: 12px;
@@ -992,6 +1101,7 @@
       padding-top: 18px;
       align-items: center;
     }
+
     .btn-verify {
       color: var(--navy);
       font-size: 13px;
@@ -1007,15 +1117,18 @@
       transition: all 0.2s;
       cursor: pointer;
     }
+
     .btn-verify:hover {
       background: var(--navy);
       color: #fff;
     }
+
     .btn-verify.credly {
       background: #ff5e36;
       color: #fff;
       border-color: #ff5e36;
     }
+
     .btn-verify.credly:hover {
       background: #e04520;
     }
@@ -1027,6 +1140,7 @@
       gap: 16px;
       margin-top: 24px;
     }
+
     .claude-card {
       background: var(--surface-subtle);
       border: 1px solid var(--border);
@@ -1039,17 +1153,20 @@
       cursor: pointer;
       transition: all 0.2s;
     }
+
     .claude-card:hover {
       background: #fff;
       border-color: var(--coral);
       transform: translateY(-2px);
       box-shadow: var(--shadow-sm);
     }
+
     .claude-title {
       font-size: 13.5px;
       font-weight: 600;
       color: var(--navy);
     }
+
     .claude-icon-wrap {
       width: 34px;
       height: 34px;
@@ -1069,6 +1186,7 @@
       padding-left: 36px;
       max-width: 900px;
     }
+
     .timeline-wrapper::before {
       content: '';
       position: absolute;
@@ -1078,6 +1196,7 @@
       width: 2px;
       background: var(--border-dark);
     }
+
     .timeline-card {
       position: relative;
       background: var(--surface);
@@ -1088,11 +1207,13 @@
       box-shadow: var(--shadow-sm);
       transition: all 0.25s ease;
     }
+
     .timeline-card:hover {
       border-color: var(--coral);
       box-shadow: var(--shadow-md);
       transform: translateX(4px);
     }
+
     .timeline-pin {
       position: absolute;
       left: -37px;
@@ -1104,6 +1225,7 @@
       border: 4px solid var(--coral);
       box-shadow: 0 0 0 4px rgba(224, 83, 60, 0.15);
     }
+
     .timeline-date-badge {
       font-size: 12px;
       font-weight: 700;
@@ -1112,18 +1234,21 @@
       letter-spacing: 1px;
       margin-bottom: 8px;
     }
+
     .timeline-role {
       font-size: 22px;
       font-weight: 700;
       color: var(--navy);
       margin-bottom: 4px;
     }
+
     .timeline-company {
       font-size: 15px;
       font-weight: 600;
       color: var(--text-muted);
       margin-bottom: 18px;
     }
+
     .timeline-bullets {
       list-style: none;
       display: flex;
@@ -1132,11 +1257,13 @@
       font-size: 14.5px;
       color: var(--text);
     }
+
     .timeline-bullets li {
       position: relative;
       padding-left: 20px;
       line-height: 1.6;
     }
+
     .timeline-bullets li::before {
       content: '▸';
       position: absolute;
@@ -1151,6 +1278,7 @@
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
       gap: 28px;
     }
+
     .skill-block {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1159,10 +1287,12 @@
       box-shadow: var(--shadow-sm);
       transition: all 0.2s;
     }
+
     .skill-block:hover {
       border-color: var(--border-dark);
       box-shadow: var(--shadow-md);
     }
+
     .skill-block-header {
       display: flex;
       align-items: center;
@@ -1171,6 +1301,7 @@
       padding-bottom: 14px;
       border-bottom: 1px solid var(--border);
     }
+
     .skill-icon-box {
       width: 40px;
       height: 40px;
@@ -1182,16 +1313,19 @@
       justify-content: center;
       font-size: 18px;
     }
+
     .skill-block-title {
       font-size: 18px;
       font-weight: 700;
       color: var(--navy);
     }
+
     .skill-tags-group {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
+
     .skill-tag-item {
       background: var(--surface-subtle);
       border: 1px solid var(--border);
@@ -1202,6 +1336,7 @@
       color: var(--navy);
       transition: all 0.2s;
     }
+
     .skill-tag-item:hover {
       background: var(--navy);
       color: #fff;
@@ -1222,6 +1357,7 @@
       position: relative;
       overflow: hidden;
     }
+
     .cp-banner::after {
       content: '</>';
       position: absolute;
@@ -1234,6 +1370,7 @@
       user-select: none;
       pointer-events: none;
     }
+
     .cp-title {
       font-family: 'Playfair Display', serif;
       font-size: 28px;
@@ -1241,28 +1378,33 @@
       margin-bottom: 12px;
       color: #fff;
     }
+
     .cp-desc {
       color: #cbd5e1;
       font-size: 15px;
       max-width: 600px;
       line-height: 1.6;
     }
+
     .cp-stats-row {
       display: flex;
       gap: 24px;
       margin-top: 18px;
       flex-wrap: wrap;
     }
+
     .cp-badge-item {
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
       padding: 8px 18px;
       border-radius: 10px;
       font-size: 13.5px;
     }
+
     .cp-badge-item strong {
       color: #fca5a5;
     }
+
     .btn-leetcode {
       background: #ffa116;
       color: #000;
@@ -1277,6 +1419,7 @@
       transition: all 0.2s;
       white-space: nowrap;
     }
+
     .btn-leetcode:hover {
       background: #ffb84d;
       transform: translateY(-2px);
@@ -1294,23 +1437,27 @@
       gap: 60px;
       position: relative;
     }
+
     .contact-info-col h3 {
       font-size: 32px;
       color: var(--navy);
       margin-bottom: 14px;
       font-weight: 700;
     }
+
     .contact-lead {
       color: var(--text-muted);
       font-size: 16px;
       margin-bottom: 32px;
       line-height: 1.6;
     }
+
     .contact-channels {
       display: flex;
       flex-direction: column;
       gap: 16px;
     }
+
     .channel-box {
       display: flex;
       align-items: center;
@@ -1324,11 +1471,13 @@
       font-weight: 600;
       transition: all 0.2s;
     }
+
     .channel-box:hover {
       background: #fff;
       border-color: var(--coral);
       transform: translateX(4px);
     }
+
     .channel-icon {
       width: 40px;
       height: 40px;
@@ -1352,12 +1501,14 @@
       justify-content: center;
       text-align: center;
     }
+
     .contact-action-col h4 {
       font-size: 22px;
       color: var(--navy);
       margin-bottom: 10px;
       font-weight: 700;
     }
+
     .contact-action-col p {
       font-size: 14px;
       color: var(--text-muted);
@@ -1373,6 +1524,7 @@
       font-size: 14px;
       color: var(--text-muted);
     }
+
     .footer-flex {
       display: flex;
       justify-content: space-between;
@@ -1380,17 +1532,20 @@
       flex-wrap: wrap;
       gap: 20px;
     }
+
     .footer-links {
       display: flex;
       gap: 24px;
       list-style: none;
     }
+
     .footer-links a {
       color: var(--text-muted);
       text-decoration: none;
       font-weight: 500;
       transition: color 0.2s;
     }
+
     .footer-links a:hover {
       color: var(--coral);
     }
@@ -1414,10 +1569,12 @@
       opacity: 0;
       transition: opacity 0.25s ease;
     }
+
     .modal-backdrop.active {
       display: flex;
       opacity: 1;
     }
+
     .modal-container {
       background: var(--surface);
       border-radius: 20px;
@@ -1431,9 +1588,11 @@
       transform: scale(0.96);
       transition: transform 0.25s ease;
     }
+
     .modal-backdrop.active .modal-container {
       transform: scale(1);
     }
+
     .modal-header {
       padding: 16px 24px;
       border-bottom: 1px solid var(--border);
@@ -1442,11 +1601,13 @@
       align-items: center;
       background: var(--surface-subtle);
     }
+
     .modal-title {
       font-size: 17px;
       font-weight: 700;
       color: var(--navy);
     }
+
     .modal-close-btn {
       background: transparent;
       border: none;
@@ -1458,9 +1619,11 @@
       border-radius: 8px;
       transition: color 0.2s;
     }
+
     .modal-close-btn:hover {
       color: var(--coral);
     }
+
     .modal-body {
       padding: 20px;
       overflow-y: auto;
@@ -1472,6 +1635,7 @@
       justify-content: center;
       background: #090c13;
     }
+
     .modal-body img {
       max-width: 100%;
       max-height: 75vh;
@@ -1479,6 +1643,7 @@
       box-shadow: var(--shadow-md);
       object-fit: contain;
     }
+
     .modal-body video {
       max-width: 100%;
       max-height: 75vh;
@@ -1486,6 +1651,7 @@
       box-shadow: var(--shadow-md);
       outline: none;
     }
+
     .modal-body iframe {
       width: 100%;
       height: 75vh;
@@ -1504,51 +1670,64 @@
         gap: 36px;
         text-align: center;
       }
+
       .hero-photo-wrapper {
         max-width: 300px;
         margin: 0 auto;
         position: relative;
       }
+
       .hero-photo-card {
         max-width: 300px;
         height: 360px;
         margin: 0 auto;
       }
+
       .hero-cpi-badge {
         right: 0;
       }
+
       .hero-lead {
         margin-left: auto;
         margin-right: auto;
       }
+
       .hero-cta-group {
         justify-content: center;
       }
+
       .hero-social-strip {
         justify-content: center;
       }
+
       .stats-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 24px;
       }
+
       .stat-item:not(:last-child)::after {
         display: none;
       }
+
       .contact-card-wrapper {
         grid-template-columns: 1fr;
         padding: 36px;
         gap: 36px;
       }
+
       .cp-banner {
         grid-template-columns: 1fr;
         text-align: center;
       }
+
       .cp-stats-row {
         justify-content: center;
       }
+
       .project-acc-header {
         padding: 24px 20px;
       }
+
       .project-acc-body {
         padding: 0 20px 24px;
       }
@@ -1557,6 +1736,7 @@
       .mobile-menu-toggle {
         display: flex;
       }
+
       .nav-links {
         position: absolute;
         top: 100%;
@@ -1576,15 +1756,18 @@
         transform: translateY(-8px);
         transition: opacity 0.25s ease, transform 0.25s ease;
       }
+
       .nav-links.active {
         display: flex;
         opacity: 1;
         pointer-events: auto;
         transform: translateY(0);
       }
+
       .nav-links li {
         width: 100%;
       }
+
       .nav-links a {
         display: block;
         padding: 12px 4px;
@@ -1592,6 +1775,7 @@
         border-bottom: 1px solid var(--surface-subtle);
         color: var(--navy);
       }
+
       .nav-links a:hover {
         color: var(--coral);
         padding-left: 6px;
@@ -1602,16 +1786,20 @@
       .container {
         padding: 0 18px;
       }
+
       section {
         padding: 56px 0;
       }
+
       .section-header {
         margin-bottom: 32px;
       }
+
       .section-title {
         font-size: clamp(26px, 6vw, 34px);
         letter-spacing: -0.3px;
       }
+
       .section-subtitle {
         font-size: 15px;
       }
@@ -1624,6 +1812,7 @@
         font-size: 12px;
         text-align: center;
       }
+
       .status-indicator {
         font-size: 11.5px;
         padding: 3px 10px;
@@ -1633,49 +1822,60 @@
       .hero {
         padding: 42px 0 36px;
       }
+
       .hero-watermark {
         display: none;
       }
+
       .hero-role-pill {
         font-size: 11px;
         padding: 5px 12px;
         margin-bottom: 16px;
         letter-spacing: 0.5px;
       }
+
       .hero-photo-wrapper {
         max-width: 260px;
         margin: 0 auto;
       }
+
       .hero-photo-card {
         max-width: 100%;
         height: 320px;
         border-radius: 20px;
         border-width: 4px;
       }
+
       .hero-accent-shape {
         display: none;
       }
+
       .hero-cpi-badge {
         bottom: 10px;
         right: -6px;
         padding: 6px 12px;
         border-radius: 12px;
       }
+
       .hero-cpi-val {
         font-size: 20px;
       }
+
       .hero-cpi-text {
         font-size: 10px;
       }
+
       .hero h1 {
         font-size: clamp(26px, 7vw, 36px);
         margin-bottom: 14px;
       }
+
       .hero-lead {
         font-size: 14.5px;
         line-height: 1.6;
         margin-bottom: 24px;
       }
+
       .hero-social-strip {
         font-size: 12.5px;
         gap: 12px;
@@ -1685,14 +1885,17 @@
       .stats-strip {
         padding: 24px 0;
       }
+
       .stats-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 16px;
       }
+
       .stat-number {
         font-size: 30px;
         margin-bottom: 4px;
       }
+
       .stat-label {
         font-size: 11.5px;
         line-height: 1.4;
@@ -1703,41 +1906,50 @@
         padding: 18px 14px;
         gap: 12px;
       }
+
       .project-acc-title {
         font-size: 19px;
       }
+
       .project-acc-teaser {
         font-size: 13.5px;
       }
+
       .project-acc-toggle-icon {
         width: 36px;
         height: 36px;
       }
+
       .project-acc-body {
         padding: 0 14px 20px;
       }
+
       .project-body-top {
         flex-direction: column;
         align-items: stretch;
         gap: 12px;
         padding-top: 18px;
       }
+
       .project-links-strip {
         flex-wrap: wrap;
         width: 100%;
         gap: 8px;
       }
+
       .btn-link-action {
         flex: 1 1 auto;
         justify-content: center;
         font-size: 12px;
         padding: 8px 12px;
       }
+
       .project-detailed-summary {
         font-size: 14px;
         line-height: 1.6;
         margin-bottom: 18px;
       }
+
       .project-highlights-grid {
         grid-template-columns: 1fr;
         padding: 14px;
@@ -1750,35 +1962,43 @@
         padding: 14px;
         margin-top: 16px;
       }
+
       .slider-header-bar {
         padding-bottom: 10px;
         margin-bottom: 12px;
       }
+
       .slider-title-text {
         font-size: 11.5px;
       }
+
       .slider-nav-btn {
         width: 30px;
         height: 30px;
         font-size: 14px;
       }
+
       .slide-image-box,
       .slide-video-container video {
         max-height: 250px;
       }
+
       .slide-caption-bar {
         padding: 10px 12px;
         font-size: 11.5px;
       }
+
       .slide-click-hint {
         font-size: 10px;
         padding: 2px 8px;
       }
+
       .slider-thumbnails-row {
         justify-content: flex-start;
         padding: 6px 0;
         gap: 8px;
       }
+
       .slider-thumb-dot {
         width: 48px;
         height: 34px;
@@ -1789,25 +2009,31 @@
         grid-template-columns: 1fr;
         gap: 18px;
       }
+
       .cert-card-enhanced {
         padding: 20px 16px;
       }
+
       .cert-top {
         gap: 14px;
         margin-bottom: 14px;
       }
+
       .cert-badge-img {
         width: 60px;
         height: 60px;
         padding: 4px;
       }
+
       .cert-details-meta h4 {
         font-size: 16px;
       }
+
       .claude-grid {
         grid-template-columns: 1fr;
         gap: 10px;
       }
+
       .claude-card {
         padding: 14px 12px;
       }
@@ -1816,9 +2042,11 @@
       .timeline-wrapper {
         padding-left: 20px;
       }
+
       .timeline-wrapper::before {
         left: 5px;
       }
+
       .timeline-pin {
         left: -22px;
         width: 14px;
@@ -1826,18 +2054,22 @@
         top: 20px;
         border-width: 3px;
       }
+
       .timeline-card {
         padding: 18px 14px;
         margin-bottom: 20px;
         border-radius: 14px;
       }
+
       .timeline-role {
         font-size: 18px;
       }
+
       .timeline-company {
         font-size: 13.5px;
         margin-bottom: 12px;
       }
+
       .timeline-bullets {
         font-size: 13px;
         gap: 8px;
@@ -1848,9 +2080,11 @@
         grid-template-columns: 1fr;
         gap: 16px;
       }
+
       .skill-block {
         padding: 20px 16px;
       }
+
       .skill-block-title {
         font-size: 16px;
       }
@@ -1861,22 +2095,27 @@
         gap: 20px;
         border-radius: 16px;
       }
+
       .cp-title {
         font-size: 22px;
       }
+
       .cp-desc {
         font-size: 13.5px;
       }
+
       .cp-stats-row {
         gap: 8px;
         flex-direction: column;
       }
+
       .cp-badge-item {
         font-size: 12px;
         padding: 6px 10px;
         width: 100%;
         text-align: center;
       }
+
       .btn-leetcode {
         width: 100%;
         justify-content: center;
@@ -1889,21 +2128,26 @@
         gap: 24px;
         border-radius: 16px;
       }
+
       .contact-info-col h3 {
         font-size: 22px;
       }
+
       .contact-lead {
         font-size: 14px;
         margin-bottom: 20px;
       }
+
       .channel-box {
         padding: 10px 12px;
         gap: 12px;
       }
+
       .channel-box div div:last-child {
         word-break: break-all;
         font-size: 12.5px;
       }
+
       .contact-action-col {
         padding: 20px 14px;
       }
@@ -1912,18 +2156,23 @@
       .modal-backdrop {
         padding: 10px;
       }
+
       .modal-container {
         border-radius: 14px;
       }
+
       .modal-header {
         padding: 12px 16px;
       }
+
       .modal-title {
         font-size: 14px;
       }
+
       .modal-body {
         padding: 10px;
       }
+
       .modal-body iframe,
       .modal-body video,
       .modal-body img {
@@ -1934,11 +2183,13 @@
       footer.site-footer {
         padding: 36px 0;
       }
+
       .footer-flex {
         flex-direction: column;
         gap: 16px;
         text-align: center;
       }
+
       .footer-links {
         flex-wrap: wrap;
         justify-content: center;
@@ -1951,28 +2202,35 @@
       .container {
         padding: 0 14px;
       }
+
       nav.nav-bar {
         height: 68px;
       }
+
       .logo-avatar {
         width: 36px;
         height: 36px;
       }
+
       .logo-text {
         font-size: 18px;
       }
+
       .logo-sub {
         font-size: 9.5px;
       }
+
       .btn-resume {
         padding: 7px 12px;
         font-size: 12px;
       }
+
       .hero-cta-group {
         flex-direction: column;
         width: 100%;
         gap: 10px;
       }
+
       .hero-cta-group .btn-primary,
       .hero-cta-group .btn-secondary {
         width: 100%;
@@ -1980,23 +2238,28 @@
         padding: 13px 18px;
         font-size: 14px;
       }
+
       .hero-social-strip {
         flex-direction: column;
         gap: 8px;
       }
+
       .cert-footer-actions {
         flex-direction: column;
         width: 100%;
         gap: 8px;
       }
+
       .cert-footer-actions .btn-verify {
         width: 100%;
         justify-content: center;
       }
+
       .slide-image-box,
       .slide-video-container video {
         max-height: 200px;
       }
+
       .contact-action-col a.btn-primary,
       .contact-action-col a.btn-secondary {
         width: 100%;
@@ -2006,6 +2269,7 @@
     }
   </style>
 </head>
+
 <body>
 
   <!-- TOP BANNER -->
@@ -2042,7 +2306,12 @@
 
         <div class="nav-actions">
           <a href="assets/Hiten_Resume_1_page_version.pdf" target="_blank" class="btn-resume">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
             Resume
           </a>
           <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation">
@@ -2060,7 +2329,7 @@
     <div class="hero-watermark">HITEN MALVI</div>
     <div class="container">
       <div class="hero-grid">
-        
+
         <!-- Left Photo Card -->
         <div class="hero-photo-wrapper">
           <div class="hero-photo-card">
@@ -2076,29 +2345,42 @@
         <!-- Right Content -->
         <div class="hero-content">
           <div class="hero-role-pill">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
             Splunk Core Certified Power User &bull; DevSecOps
           </div>
-          
+
           <h1>
             Architecting modern SIEM, <span class="italic">vulnerability intelligence</span> &amp; AI defenses.
           </h1>
-          
+
           <p class="hero-lead">
-            I'm <strong>Hiten Malvi</strong>, a Junior SOC / SIEM Analyst with hands-on experience operating enterprise Splunk architectures on AWS, engineering automated SBOM vulnerability pipelines, and building cutting-edge AI data leak prevention platforms.
+            I'm <strong>Hiten Malvi</strong>, a SOC / SIEM Analyst with hands-on experience operating enterprise
+            Splunk architectures on AWS, engineering automated SBOM vulnerability pipelines, and building cutting-edge
+            AI data leak prevention platforms.
           </p>
 
           <div class="hero-cta-group">
             <a href="#projects" class="btn-primary">
               Explore Selected Projects
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
             </a>
             <a href="assets/Hiten_Resume_1_page_version.pdf" target="_blank" class="btn-secondary">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+              </svg>
               View 1-Page Resume
             </a>
             <a href="#certifications" class="btn-secondary">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
               Credentials
             </a>
           </div>
@@ -2145,12 +2427,13 @@
        ======================================================== -->
   <section id="projects">
     <div class="container">
-      
+
       <div class="section-header">
-        <div class="section-eyebrow">Interactive Portfolio Showcase</div>
-        <h2 class="section-title">Production Projects</h2>
+        <div class="section-eyebrow">Architecture &amp; Live Implementations</div>
+        <h2 class="section-title">Featured Security &amp; Engineering Projects</h2>
         <p class="section-subtitle">
-          Click any project card below to expand its full technical specifications, architecture highlights, and interactive media gallery (photos &amp; videos).
+          Click any project card below to expand its full technical specifications, architecture highlights, and
+          interactive media gallery (photos &amp; videos).
         </p>
       </div>
 
@@ -2168,11 +2451,14 @@
               </div>
               <h3 class="project-acc-title">PromptProtect — AI-Based LLM Data Leak Prevention Platform</h3>
               <p class="project-acc-teaser">
-                Enterprise browser extension &amp; backend engine detecting 60+ sensitive entity types with 95% accuracy via fine-tuned GLiNER. Sub-0.5s real-time LLM prompt sanitization.
+                Enterprise browser extension &amp; backend engine detecting 60+ sensitive entity types with 95% accuracy
+                via fine-tuned GLiNER. Sub-0.5s real-time LLM prompt sanitization.
               </p>
             </div>
             <div class="project-acc-toggle-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
             </div>
           </div>
 
@@ -2188,14 +2474,21 @@
               </div>
               <div class="project-links-strip">
                 <a href="https://promptprotect.dataelicit.com" target="_blank" class="btn-link-action live">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
                   Visit Live Platform
                 </a>
               </div>
             </div>
 
             <p class="project-detailed-summary">
-              PromptProtect solves the emerging enterprise vulnerability of confidential business data leaking into public generative AI models (ChatGPT, Claude, Gemini). It operates as a browser extension connected to a high-throughput backend server that intercepts prompts, evaluates them against 5 granular policy categories, and streams security telemetry directly to Splunk SIEM for threat logging.
+              PromptProtect solves the emerging enterprise vulnerability of confidential business data leaking into
+              public generative AI models (ChatGPT, Claude, Gemini). It operates as a browser extension connected to a
+              high-throughput backend server that intercepts prompts, evaluates them against 5 granular policy
+              categories, and streams security telemetry directly to Splunk SIEM for threat logging.
             </p>
 
             <div class="project-highlights-grid">
@@ -2203,28 +2496,32 @@
                 <div class="highlight-icon">🛡️</div>
                 <div class="highlight-text">
                   <h5>60+ Entity Types Detected</h5>
-                  <p>Covers PII (names, SSNs, Aadhaar), PCI (credit card details), PHI, API secrets, private keys, and infrastructure tokens.</p>
+                  <p>Covers PII (names, SSNs, Aadhaar), PCI (credit card details), PHI, API secrets, private keys, and
+                    infrastructure tokens.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">⚡</div>
                 <div class="highlight-text">
                   <h5>High Throughput (&lt;0.5s)</h5>
-                  <p>Engineered batching &amp; multithreaded inference pipelines, achieving ~5,000 words/second and cutting latency from 3s down to 0.45s.</p>
+                  <p>Engineered batching &amp; multithreaded inference pipelines, achieving ~5,000 words/second and
+                    cutting latency from 3s down to 0.45s.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">🎯</div>
                 <div class="highlight-text">
                   <h5>95% Accuracy with GLiNER</h5>
-                  <p>Evaluated Qwen, BERT, and transformer variants before fine-tuning GLiNER for bidirectional entity span recognition.</p>
+                  <p>Evaluated Qwen, BERT, and transformer variants before fine-tuning GLiNER for bidirectional entity
+                    span recognition.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">🔐</div>
                 <div class="highlight-text">
                   <h5>5-Role Enterprise RBAC</h5>
-                  <p>Integrated Windows Active Directory, LDAP, and SAML 2.0 SSO with customizable policy groups and rules management.</p>
+                  <p>Integrated Windows Active Directory, LDAP, and SAML 2.0 SSO with customizable policy groups and
+                    rules management.</p>
                 </div>
               </div>
             </div>
@@ -2233,12 +2530,17 @@
             <div class="mini-media-slider-box" id="slider-box-promptprotect">
               <div class="slider-header-bar">
                 <div class="slider-title-text">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
                   Project Media (Showing 1 by 1 &bull; Click to Enlarge)
                 </div>
                 <div class="slider-controls">
                   <span class="slider-counter" id="counter-promptprotect">1 / 2</span>
-                  <button class="slider-nav-btn" onclick="prevSlide('promptprotect')" title="Previous item">&#8592;</button>
+                  <button class="slider-nav-btn" onclick="prevSlide('promptprotect')"
+                    title="Previous item">&#8592;</button>
                   <button class="slider-nav-btn" onclick="nextSlide('promptprotect')" title="Next item">&#8594;</button>
                 </div>
               </div>
@@ -2246,7 +2548,8 @@
               <div class="slider-viewport" id="viewport-promptprotect">
                 <!-- Slide 1 -->
                 <div class="slide-item active" data-index="0">
-                  <div class="slide-image-box" onclick="openImageModal('assets/PromptProtect/dashboard2.webp', 'PromptProtect — Executive Security Dashboard')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/PromptProtect/dashboard2.webp', 'PromptProtect — Executive Security Dashboard')">
                     <img src="assets/PromptProtect/dashboard2.webp" alt="PromptProtect Dashboard">
                     <div class="slide-caption-bar">
                       <span>Executive Security Dashboard — Real-time Audit &amp; Threat Analytics</span>
@@ -2256,7 +2559,8 @@
                 </div>
                 <!-- Slide 2 -->
                 <div class="slide-item" data-index="1">
-                  <div class="slide-image-box" onclick="openImageModal('assets/PromptProtect/detections.webp', 'PromptProtect — Real-time Sensitive Entity Detections')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/PromptProtect/detections.webp', 'PromptProtect — Real-time Sensitive Entity Detections')">
                     <img src="assets/PromptProtect/detections.webp" alt="PromptProtect Detections">
                     <div class="slide-caption-bar">
                       <span>Live Entity Detections — Contextual NER Classification</span>
@@ -2292,11 +2596,14 @@
               </div>
               <h3 class="project-acc-title">XBOM — Software Supply Chain &amp; Vulnerability Intelligence Pipeline</h3>
               <p class="project-acc-teaser">
-                Comprehensive multi-BOM pipeline (SBOM, HBOM, AIBOM, CBOM) processing packages with Syft &amp; CycloneDX. Live NVD/OSV API vulnerability correlation across 200,000+ CVEs.
+                Comprehensive multi-BOM pipeline (SBOM, HBOM, AIBOM, CBOM) processing packages with Syft &amp;
+                CycloneDX. Live NVD/OSV API vulnerability correlation across 200,000+ CVEs.
               </p>
             </div>
             <div class="project-acc-toggle-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
             </div>
           </div>
 
@@ -2317,7 +2624,10 @@
             </div>
 
             <p class="project-detailed-summary">
-              XBOM is an automated supply chain security architecture that ingests package discovery files from heterogeneous production servers. It normalizes inventories into standardized CycloneDX formats, matches component dependencies against CVE feeds from NVD and OSV APIs, and delivers rich, role-based analytics through 8 custom Splunk dashboard panels.
+              XBOM is an automated supply chain security architecture that ingests package discovery files from
+              heterogeneous production servers. It normalizes inventories into standardized CycloneDX formats, matches
+              component dependencies against CVE feeds from NVD and OSV APIs, and delivers rich, role-based analytics
+              through 8 custom Splunk dashboard panels.
             </p>
 
             <div class="project-highlights-grid">
@@ -2325,28 +2635,32 @@
                 <div class="highlight-icon">📦</div>
                 <div class="highlight-text">
                   <h5>Universal BOM Ingestion</h5>
-                  <p>Covers Software (SBOM), Hardware (HBOM), AI Models (AIBOM), and Container environments (CBOM) with CycloneDX schemas.</p>
+                  <p>Covers Software (SBOM), Hardware (HBOM), AI Models (AIBOM), and Container environments (CBOM) with
+                    CycloneDX schemas.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">🔍</div>
                 <div class="highlight-text">
                   <h5>200,000+ CVEs Enriched</h5>
-                  <p>Enriches packages with severity metrics, CVSS scores, remediation suggestions, and automated daily re-checks on dependency updates.</p>
+                  <p>Enriches packages with severity metrics, CVSS scores, remediation suggestions, and automated daily
+                    re-checks on dependency updates.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">📊</div>
                 <div class="highlight-text">
                   <h5>8 Splunk Dashboard Panels</h5>
-                  <p>Engineered comprehensive dashboards for Executive Posture, AIBOM, CBOM, HBOM, package diff changes, and ingestion health.</p>
+                  <p>Engineered comprehensive dashboards for Executive Posture, AIBOM, CBOM, HBOM, package diff changes,
+                    and ingestion health.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">🤖</div>
                 <div class="highlight-text">
                   <h5>30% False Positive Reduction</h5>
-                  <p>Integrated Google Gemini AI to review contextual exploitation feasibility, drastically reducing alert fatigue for analysts.</p>
+                  <p>Integrated Google Gemini AI to review contextual exploitation feasibility, drastically reducing
+                    alert fatigue for analysts.</p>
                 </div>
               </div>
             </div>
@@ -2355,7 +2669,11 @@
             <div class="mini-media-slider-box" id="slider-box-xbom">
               <div class="slider-header-bar">
                 <div class="slider-title-text">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
                   XBOM Dashboards Window (Showing 1 by 1 &bull; 9 Photos)
                 </div>
                 <div class="slider-controls">
@@ -2368,7 +2686,8 @@
               <div class="slider-viewport" id="viewport-xbom">
                 <!-- Slide 0 -->
                 <div class="slide-item active" data-index="0">
-                  <div class="slide-image-box" onclick="openImageModal('assets/Photos_XBOM/executive_dashboard.png', 'XBOM — Executive Security Posture Dashboard')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/Photos_XBOM/executive_dashboard.png', 'XBOM — Executive Security Posture Dashboard')">
                     <img src="assets/Photos_XBOM/executive_dashboard.png" alt="Executive Dashboard">
                     <div class="slide-caption-bar">
                       <span>Executive Dashboard — High-level vulnerability metrics &amp; risk posture</span>
@@ -2378,7 +2697,8 @@
                 </div>
                 <!-- Slide 1 -->
                 <div class="slide-item" data-index="1">
-                  <div class="slide-image-box" onclick="openImageModal('assets/Photos_XBOM/sbom_dashboard.png', 'XBOM — Software Bill of Materials (SBOM) Dashboard')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/Photos_XBOM/sbom_dashboard.png', 'XBOM — Software Bill of Materials (SBOM) Dashboard')">
                     <img src="assets/Photos_XBOM/sbom_dashboard.png" alt="SBOM Dashboard">
                     <div class="slide-caption-bar">
                       <span>SBOM Dashboard — Comprehensive package inventory &amp; CVE correlation</span>
@@ -2388,7 +2708,8 @@
                 </div>
                 <!-- Slide 2 -->
                 <div class="slide-item" data-index="2">
-                  <div class="slide-image-box" onclick="openImageModal('assets/Photos_XBOM/aibom_dashboard.png', 'XBOM — AI Bill of Materials (AIBOM) Dashboard')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/Photos_XBOM/aibom_dashboard.png', 'XBOM — AI Bill of Materials (AIBOM) Dashboard')">
                     <img src="assets/Photos_XBOM/aibom_dashboard.png" alt="AIBOM Dashboard">
                     <div class="slide-caption-bar">
                       <span>AIBOM Dashboard — AI/ML model dependencies, weights &amp; framework security</span>
@@ -2398,7 +2719,8 @@
                 </div>
                 <!-- Slide 3 -->
                 <div class="slide-item" data-index="3">
-                  <div class="slide-image-box" onclick="openImageModal('assets/Photos_XBOM/cbom_dashboard.png', 'XBOM — Container Bill of Materials (CBOM) Dashboard')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/Photos_XBOM/cbom_dashboard.png', 'XBOM — Container Bill of Materials (CBOM) Dashboard')">
                     <img src="assets/Photos_XBOM/cbom_dashboard.png" alt="CBOM Dashboard">
                     <div class="slide-caption-bar">
                       <span>CBOM Dashboard — Docker image layer analysis &amp; container vulnerabilities</span>
@@ -2408,7 +2730,8 @@
                 </div>
                 <!-- Slide 4 -->
                 <div class="slide-item" data-index="4">
-                  <div class="slide-image-box" onclick="openImageModal('assets/Photos_XBOM/hbom_dashboard.png', 'XBOM — Hardware Bill of Materials (HBOM) Dashboard')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/Photos_XBOM/hbom_dashboard.png', 'XBOM — Hardware Bill of Materials (HBOM) Dashboard')">
                     <img src="assets/Photos_XBOM/hbom_dashboard.png" alt="HBOM Dashboard">
                     <div class="slide-caption-bar">
                       <span>HBOM Dashboard — Hardware component specifications &amp; firmware versions</span>
@@ -2418,7 +2741,8 @@
                 </div>
                 <!-- Slide 5 -->
                 <div class="slide-item" data-index="5">
-                  <div class="slide-image-box" onclick="openImageModal('assets/Photos_XBOM/unified_asset.png', 'XBOM — Unified Asset & Package Inventory')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/Photos_XBOM/unified_asset.png', 'XBOM — Unified Asset & Package Inventory')">
                     <img src="assets/Photos_XBOM/unified_asset.png" alt="Unified Asset Inventory">
                     <div class="slide-caption-bar">
                       <span>Unified Asset Inventory — Cross-host asset discovery &amp; tracking</span>
@@ -2428,7 +2752,8 @@
                 </div>
                 <!-- Slide 6 -->
                 <div class="slide-item" data-index="6">
-                  <div class="slide-image-box" onclick="openImageModal('assets/Photos_XBOM/package_change_dashboard.png', 'XBOM — Package Change & Diff Tracking')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/Photos_XBOM/package_change_dashboard.png', 'XBOM — Package Change & Diff Tracking')">
                     <img src="assets/Photos_XBOM/package_change_dashboard.png" alt="Package Change Dashboard">
                     <div class="slide-caption-bar">
                       <span>Package Change Tracker — Version upgrade monitoring &amp; newly introduced CVEs</span>
@@ -2438,7 +2763,8 @@
                 </div>
                 <!-- Slide 7 -->
                 <div class="slide-item" data-index="7">
-                  <div class="slide-image-box" onclick="openImageModal('assets/Photos_XBOM/health_dashboard.png', 'XBOM — Pipeline Health & Host Ingestion Metrics')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/Photos_XBOM/health_dashboard.png', 'XBOM — Pipeline Health & Host Ingestion Metrics')">
                     <img src="assets/Photos_XBOM/health_dashboard.png" alt="Health Dashboard">
                     <div class="slide-caption-bar">
                       <span>Pipeline Health — Modular input throughput, parser metrics &amp; host health</span>
@@ -2448,7 +2774,8 @@
                 </div>
                 <!-- Slide 8 -->
                 <div class="slide-item" data-index="8">
-                  <div class="slide-image-box" onclick="openImageModal('assets/Photos_XBOM/xbom_app_setup.png', 'XBOM — Splunk App Setup & Modular Input Configuration')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/Photos_XBOM/xbom_app_setup.png', 'XBOM — Splunk App Setup & Modular Input Configuration')">
                     <img src="assets/Photos_XBOM/xbom_app_setup.png" alt="XBOM App Setup">
                     <div class="slide-caption-bar">
                       <span>Splunk App Configuration — Modular input setup &amp; ingestion configuration</span>
@@ -2460,15 +2787,24 @@
 
               <!-- Thumbnails row -->
               <div class="slider-thumbnails-row" id="thumbs-xbom">
-                <div class="slider-thumb-dot active" onclick="goToSlide('xbom', 0)"><img src="assets/Photos_XBOM/executive_dashboard.png" alt="Thumb 0"></div>
-                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 1)"><img src="assets/Photos_XBOM/sbom_dashboard.png" alt="Thumb 1"></div>
-                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 2)"><img src="assets/Photos_XBOM/aibom_dashboard.png" alt="Thumb 2"></div>
-                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 3)"><img src="assets/Photos_XBOM/cbom_dashboard.png" alt="Thumb 3"></div>
-                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 4)"><img src="assets/Photos_XBOM/hbom_dashboard.png" alt="Thumb 4"></div>
-                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 5)"><img src="assets/Photos_XBOM/unified_asset.png" alt="Thumb 5"></div>
-                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 6)"><img src="assets/Photos_XBOM/package_change_dashboard.png" alt="Thumb 6"></div>
-                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 7)"><img src="assets/Photos_XBOM/health_dashboard.png" alt="Thumb 7"></div>
-                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 8)"><img src="assets/Photos_XBOM/xbom_app_setup.png" alt="Thumb 8"></div>
+                <div class="slider-thumb-dot active" onclick="goToSlide('xbom', 0)"><img
+                    src="assets/Photos_XBOM/executive_dashboard.png" alt="Thumb 0"></div>
+                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 1)"><img
+                    src="assets/Photos_XBOM/sbom_dashboard.png" alt="Thumb 1"></div>
+                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 2)"><img
+                    src="assets/Photos_XBOM/aibom_dashboard.png" alt="Thumb 2"></div>
+                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 3)"><img
+                    src="assets/Photos_XBOM/cbom_dashboard.png" alt="Thumb 3"></div>
+                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 4)"><img
+                    src="assets/Photos_XBOM/hbom_dashboard.png" alt="Thumb 4"></div>
+                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 5)"><img
+                    src="assets/Photos_XBOM/unified_asset.png" alt="Thumb 5"></div>
+                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 6)"><img
+                    src="assets/Photos_XBOM/package_change_dashboard.png" alt="Thumb 6"></div>
+                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 7)"><img
+                    src="assets/Photos_XBOM/health_dashboard.png" alt="Thumb 7"></div>
+                <div class="slider-thumb-dot" onclick="goToSlide('xbom', 8)"><img
+                    src="assets/Photos_XBOM/xbom_app_setup.png" alt="Thumb 8"></div>
               </div>
             </div>
 
@@ -2483,15 +2819,21 @@
             <div class="project-acc-header-left">
               <div class="project-acc-meta-row">
                 <span class="project-badge-pill">Computer Vision &bull; Industrial AI</span>
-                <span style="font-size:12.5px; color:var(--coral); font-weight:700;">99.8% Verified Accuracy &bull; 2 Videos + Photo</span>
+                <span style="font-size:12.5px; color:var(--coral); font-weight:700;">99.8% Verified Accuracy &bull; 2
+                  Videos + Photo</span>
               </div>
-              <h3 class="project-acc-title">AI Vision — CNC Machine Production Monitoring &amp; Automated Piece Counting</h3>
+              <h3 class="project-acc-title">AI Vision — CNC Machine Production Monitoring &amp; Automated Piece Counting
+              </h3>
               <p class="project-acc-teaser">
-                Non-invasive AI Computer Vision system delivering 99.8% piece counting accuracy. Replaced a &#8377;1.5 Lakh PLC/IoT hardware setup that suffered from 40%–50% inaccuracy, tracking live CCTV tower light states without missing a single piece.
+                Non-invasive AI Computer Vision system delivering 99.8% piece counting accuracy. Replaced a &#8377;1.5
+                Lakh PLC/IoT hardware setup that suffered from 40%–50% inaccuracy, tracking live CCTV tower light states
+                without missing a single piece.
               </p>
             </div>
             <div class="project-acc-toggle-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
             </div>
           </div>
 
@@ -2507,18 +2849,30 @@
                 <span class="tech-pill">Finite State Machines</span>
               </div>
               <div class="project-links-strip">
-                <span class="btn-link-action" style="background:var(--coral); color:#fff; border-color:var(--coral);">99.8% Accurate Deployment</span>
+                <span class="btn-link-action"
+                  style="background:var(--coral); color:#fff; border-color:var(--coral);">99.8% Accurate
+                  Deployment</span>
               </div>
             </div>
 
             <p class="project-detailed-summary">
-              Developed and deployed an end-to-end edge AI Computer Vision solution for industrial CNC manufacturing floors.
+              Developed and deployed an end-to-end edge AI Computer Vision solution for industrial CNC manufacturing
+              floors.
               <br><br>
-              <strong>The Challenge &amp; Hardware Failure:</strong> The industrial organization previously spent <strong>&#8377;1.5 Lakhs</strong> implementing traditional PLC hardware and IoT sensors to read signals directly from CNC machine light towers. Despite the substantial investment, the hardware setup suffered from electrical interference and signal noise, remaining persistently inaccurate with an unacceptable <strong>40% to 50% error rate</strong>.
+              <strong>The Challenge &amp; Hardware Failure:</strong> The industrial organization previously spent
+              <strong>&#8377;1.5 Lakhs</strong> implementing traditional PLC hardware and IoT sensors to read signals
+              directly from CNC machine light towers. Despite the substantial investment, the hardware setup suffered
+              from electrical interference and signal noise, remaining persistently inaccurate with an unacceptable
+              <strong>40% to 50% error rate</strong>.
               <br><br>
-              <strong>The AI Vision Solution:</strong> To solve this, I designed and deployed a non-invasive computer vision pipeline utilizing live CCTV camera feeds pointing at the machine tower lights. By tracking multi-tier color states, blinking frequencies, and state transitions (cutting, waiting, emergency stop), the system bypassed all physical wiring, hardware sensors, and electrical noise.
+              <strong>The AI Vision Solution:</strong> To solve this, I designed and deployed a non-invasive computer
+              vision pipeline utilizing live CCTV camera feeds pointing at the machine tower lights. By tracking
+              multi-tier color states, blinking frequencies, and state transitions (cutting, waiting, emergency stop),
+              the system bypassed all physical wiring, hardware sensors, and electrical noise.
               <br><br>
-              <strong>The Result:</strong> Achieved an unprecedented <strong>99.8% counting accuracy</strong> — operating continuously without missing a single piece across thousands of operational cycles, completely replacing the &#8377;1.5L PLC system at a fraction of the cost.
+              <strong>The Result:</strong> Achieved an unprecedented <strong>99.8% counting accuracy</strong> —
+              operating continuously without missing a single piece across thousands of operational cycles, completely
+              replacing the &#8377;1.5L PLC system at a fraction of the cost.
             </p>
 
             <div class="project-highlights-grid">
@@ -2526,28 +2880,32 @@
                 <div class="highlight-icon">🎯</div>
                 <div class="highlight-text">
                   <h5>99.8% Counting Accuracy</h5>
-                  <p>Eliminated manual counting errors and missed pieces across operating shifts with robust machine-state detection.</p>
+                  <p>Eliminated manual counting errors and missed pieces across operating shifts with robust
+                    machine-state detection.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">💡</div>
                 <div class="highlight-text">
                   <h5>Replaced &#8377;1.5L PLC Failure</h5>
-                  <p>Succeeded where a &#8377;1.5 Lakh PLC/IoT hardware implementation failed with 40%–50% inaccuracy.</p>
+                  <p>Succeeded where a &#8377;1.5 Lakh PLC/IoT hardware implementation failed with 40%–50% inaccuracy.
+                  </p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">📹</div>
                 <div class="highlight-text">
                   <h5>RTSP Multi-Channel Ingestion</h5>
-                  <p>Decodes and processes CCTV camera streams in real time with lightweight CPU footprints suitable for shopfloor servers.</p>
+                  <p>Decodes and processes CCTV camera streams in real time with lightweight CPU footprints suitable for
+                    shopfloor servers.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">📊</div>
                 <div class="highlight-text">
                   <h5>Automated Shift Production Handover</h5>
-                  <p>Flask web application connected to SQLite for shift-wise operator handover, historical auditing, and downtime logs.</p>
+                  <p>Flask web application connected to SQLite for shift-wise operator handover, historical auditing,
+                    and downtime logs.</p>
                 </div>
               </div>
             </div>
@@ -2556,7 +2914,10 @@
             <div class="mini-media-slider-box" id="slider-box-cnc">
               <div class="slider-header-bar">
                 <div class="slider-title-text">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10" />
+                    <polygon points="10 8 16 12 10 16 10 8" />
+                  </svg>
                   CNC Media Window (Showing 1 by 1 &bull; 2 Videos + Photo)
                 </div>
                 <div class="slider-controls">
@@ -2567,10 +2928,11 @@
               </div>
 
               <div class="slider-viewport" id="viewport-cnc">
-                
+
                 <!-- Slide 0: Photo -->
                 <div class="slide-item active" data-index="0">
-                  <div class="slide-image-box" onclick="openImageModal('assets/CNC/Live_Dashboard_photo.png', 'CNC Monitoring — Live Production Dashboard')">
+                  <div class="slide-image-box"
+                    onclick="openImageModal('assets/CNC/Live_Dashboard_photo.png', 'CNC Monitoring — Live Production Dashboard')">
                     <img src="assets/CNC/Live_Dashboard_photo.png" alt="CNC Dashboard Photo">
                     <div class="slide-caption-bar">
                       <span>[Photo 1/3] Live Dashboard &bull; Machine Status &amp; Real-Time Counts</span>
@@ -2587,9 +2949,12 @@
                       Your browser does not support HTML5 video.
                     </video>
                   </div>
-                  <div style="background:#0e131f; padding:12px 18px; display:flex; justify-content:space-between; align-items:center;">
-                    <span style="color:#cbd5e1; font-size:13px; font-weight:600;">[Video 2/3] Live CCTV Computer Vision Tower Light Detection</span>
-                    <button class="btn-pop-video" onclick="openVideoModal('assets/CNC/Live_CNC_vision_detection.mp4', 'Live CCTV CNC Vision Detection Demo')">
+                  <div
+                    style="background:#0e131f; padding:12px 18px; display:flex; justify-content:space-between; align-items:center;">
+                    <span style="color:#cbd5e1; font-size:13px; font-weight:600;">[Video 2/3] Live CCTV Computer Vision
+                      Tower Light Detection</span>
+                    <button class="btn-pop-video"
+                      onclick="openVideoModal('assets/CNC/Live_CNC_vision_detection.mp4', 'Live CCTV CNC Vision Detection Demo')">
                       <span>&#x2922; Play in Fullscreen Modal</span>
                     </button>
                   </div>
@@ -2603,9 +2968,12 @@
                       Your browser does not support HTML5 video.
                     </video>
                   </div>
-                  <div style="background:#0e131f; padding:12px 18px; display:flex; justify-content:space-between; align-items:center;">
-                    <span style="color:#cbd5e1; font-size:13px; font-weight:600;">[Video 3/3] Full Screen System Demo &amp; Shift Production Flow</span>
-                    <button class="btn-pop-video" onclick="openVideoModal('assets/CNC/Screen Recording.mp4', 'CNC Production Monitoring Screen Recording')">
+                  <div
+                    style="background:#0e131f; padding:12px 18px; display:flex; justify-content:space-between; align-items:center;">
+                    <span style="color:#cbd5e1; font-size:13px; font-weight:600;">[Video 3/3] Full Screen System Demo
+                      &amp; Shift Production Flow</span>
+                    <button class="btn-pop-video"
+                      onclick="openVideoModal('assets/CNC/Screen Recording.mp4', 'CNC Production Monitoring Screen Recording')">
                       <span>&#x2922; Play in Fullscreen Modal</span>
                     </button>
                   </div>
@@ -2645,11 +3013,14 @@
               </div>
               <h3 class="project-acc-title">DataElicit Web Platform &amp; Enterprise Infrastructure</h3>
               <p class="project-acc-teaser">
-                Architected official corporate web infrastructure with on-premise Windows Active Directory &amp; LDAP authentication, Cloudflare CDN, MongoDB, and automated testing pipelines.
+                Architected official corporate web infrastructure with on-premise Windows Active Directory &amp; LDAP
+                authentication, Cloudflare CDN, MongoDB, and automated testing pipelines.
               </p>
             </div>
             <div class="project-acc-toggle-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
             </div>
           </div>
 
@@ -2666,14 +3037,21 @@
               </div>
               <div class="project-links-strip">
                 <a href="https://dataelicit.com" target="_blank" class="btn-link-action live">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
                   Visit dataelicit.com
                 </a>
               </div>
             </div>
 
             <p class="project-detailed-summary">
-              Built and maintained the complete production web stack for DataElicit. Designed hybrid identity mechanisms bridging cloud microservices to on-premises Windows Active Directory via LDAP, established security baselines on Linux servers behind Nginx reverse proxies, configured Cloudflare edge protection, and engineered automated deployment health checks.
+              Built and maintained the complete production web stack for DataElicit. Designed hybrid identity mechanisms
+              bridging cloud microservices to on-premises Windows Active Directory via LDAP, established security
+              baselines on Linux servers behind Nginx reverse proxies, configured Cloudflare edge protection, and
+              engineered automated deployment health checks.
             </p>
 
             <div class="project-highlights-grid">
@@ -2681,28 +3059,32 @@
                 <div class="highlight-icon">🏢</div>
                 <div class="highlight-text">
                   <h5>Active Directory &amp; LDAP Sync</h5>
-                  <p>Direct connectivity with enterprise Windows Server domain controllers for secure internal authentication and access control.</p>
+                  <p>Direct connectivity with enterprise Windows Server domain controllers for secure internal
+                    authentication and access control.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">☁️</div>
                 <div class="highlight-text">
                   <h5>AWS Cloud Ecosystem</h5>
-                  <p>Managed EC2 instances, least-privilege IAM policies, CloudWatch log streams, and Lambda triggers for platform stability.</p>
+                  <p>Managed EC2 instances, least-privilege IAM policies, CloudWatch log streams, and Lambda triggers
+                    for platform stability.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">🔒</div>
                 <div class="highlight-text">
                   <h5>Edge Security &amp; CDN</h5>
-                  <p>Leveraged Cloudflare CDN, DDoS mitigation, SSL/TLS full termination, and custom security rules for public assets.</p>
+                  <p>Leveraged Cloudflare CDN, DDoS mitigation, SSL/TLS full termination, and custom security rules for
+                    public assets.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">🔄</div>
                 <div class="highlight-text">
                   <h5>Automated CI/CD Testing</h5>
-                  <p>Git-based automated testing scripts validating website connectivity, API health, and backend service uptime.</p>
+                  <p>Git-based automated testing scripts validating website connectivity, API health, and backend
+                    service uptime.</p>
                 </div>
               </div>
             </div>
@@ -2721,11 +3103,14 @@
               </div>
               <h3 class="project-acc-title">SplunkMind — AI-Powered Splunk Automation Platform</h3>
               <p class="project-acc-teaser">
-                Automation platform cutting Splunk cluster deployment time by 50%. Integrated Gemini AI query assistant for automated SPL queries and operational troubleshooting.
+                Automation platform cutting Splunk cluster deployment time by 50%. Integrated Gemini AI query assistant
+                for automated SPL queries and operational troubleshooting.
               </p>
             </div>
             <div class="project-acc-toggle-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
             </div>
           </div>
 
@@ -2745,7 +3130,10 @@
             </div>
 
             <p class="project-detailed-summary">
-              SplunkMind addresses the administrative friction of provisioning, configuring, and querying distributed Splunk clusters. By uniting headless SSH script orchestration with Google Gemini's generative capabilities, security analysts can query logs using natural human language while junior engineers deploy validated multi-node environments in minutes.
+              SplunkMind addresses the administrative friction of provisioning, configuring, and querying distributed
+              Splunk clusters. By uniting headless SSH script orchestration with Google Gemini's generative
+              capabilities, security analysts can query logs using natural human language while junior engineers deploy
+              validated multi-node environments in minutes.
             </p>
 
             <div class="project-highlights-grid">
@@ -2753,14 +3141,16 @@
                 <div class="highlight-icon">⏱️</div>
                 <div class="highlight-text">
                   <h5>50% Reduced Deployment Time</h5>
-                  <p>Pre-configured shell and SSH routines automate directory setups, firewall rules, and forwarder-to-indexer handshakes.</p>
+                  <p>Pre-configured shell and SSH routines automate directory setups, firewall rules, and
+                    forwarder-to-indexer handshakes.</p>
                 </div>
               </div>
               <div class="highlight-item">
                 <div class="highlight-icon">🤖</div>
                 <div class="highlight-text">
                   <h5>Natural Language to SPL</h5>
-                  <p>Converts analyst questions ("find all failed logins with more than 5 attempts in 10 minutes") into optimized SPL syntax.</p>
+                  <p>Converts analyst questions ("find all failed logins with more than 5 attempts in 10 minutes") into
+                    optimized SPL syntax.</p>
                 </div>
               </div>
             </div>
@@ -2775,17 +3165,18 @@
   <!-- VERIFIED CERTIFICATIONS SECTION -->
   <section id="certifications" style="background: var(--surface-subtle);">
     <div class="container">
-      
+
       <div class="section-header">
         <div class="section-eyebrow">Verified Credentials</div>
         <h2 class="section-title">Industry Certifications</h2>
         <p class="section-subtitle">
-          Officially verified badges from Cisco Networking Academy, Splunk, and Anthropic Claude Academy. Click any badge to verify directly on Credly or view credentials.
+          Officially verified badges from Cisco Networking Academy, Splunk, and Anthropic Claude Academy. Click any
+          badge to verify directly on Credly or view credentials.
         </p>
       </div>
 
       <div class="certs-grid-enhanced">
-        
+
         <!-- Splunk Power User -->
         <div class="cert-card-enhanced">
           <div class="cert-top">
@@ -2797,14 +3188,21 @@
             </div>
           </div>
           <p style="font-size:13.5px; color:var(--text-muted); margin-bottom:18px;">
-            Demonstrates advanced proficiency in SPL searches, data correlation, statistical reporting, custom alerts, field extraction, and enterprise dashboard architecture.
+            Demonstrates advanced proficiency in SPL searches, data correlation, statistical reporting, custom alerts,
+            field extraction, and enterprise dashboard architecture.
           </p>
           <div class="cert-footer-actions">
-            <a href="https://www.credly.com/badges/e9983df4-6467-49e5-99f9-3c6a07113378/public_url" target="_blank" rel="noopener" class="btn-verify credly">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <a href="https://www.credly.com/badges/e9983df4-6467-49e5-99f9-3c6a07113378/public_url" target="_blank"
+              rel="noopener" class="btn-verify credly">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
               Verify on Credly
             </a>
-            <button class="btn-verify" onclick="openImageModal('assets/Certs/splunk-core-certified-power-user.png', 'Splunk Core Certified Power User')">
+            <button class="btn-verify"
+              onclick="openImageModal('assets/Certs/splunk-core-certified-power-user.png', 'Splunk Core Certified Power User')">
               View Badge
             </button>
           </div>
@@ -2821,14 +3219,21 @@
             </div>
           </div>
           <p style="font-size:13.5px; color:var(--text-muted); margin-bottom:18px;">
-            Covers modern cyber threat landscape, vulnerability defense principles, network security concepts, confidentiality, integrity, and availability (CIA triad).
+            Covers modern cyber threat landscape, vulnerability defense principles, network security concepts,
+            confidentiality, integrity, and availability (CIA triad).
           </p>
           <div class="cert-footer-actions">
-            <a href="https://www.credly.com/badges/13951645-9bd0-4ab5-ae84-0bd9e40c8360/public_url" target="_blank" rel="noopener" class="btn-verify credly">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <a href="https://www.credly.com/badges/13951645-9bd0-4ab5-ae84-0bd9e40c8360/public_url" target="_blank"
+              rel="noopener" class="btn-verify credly">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
               Verify on Credly
             </a>
-            <button class="btn-verify" onclick="openImageModal('assets/Certs/introduction-to-cybersecurity.png', 'Cisco Introduction to Cybersecurity')">
+            <button class="btn-verify"
+              onclick="openImageModal('assets/Certs/introduction-to-cybersecurity.png', 'Cisco Introduction to Cybersecurity')">
               View Badge
             </button>
           </div>
@@ -2845,14 +3250,21 @@
             </div>
           </div>
           <p style="font-size:13.5px; color:var(--text-muted); margin-bottom:18px;">
-            Fundamental networking architecture, OSI &amp; TCP/IP models, IP addressing and subnetting, packet routing, and network hardware configurations.
+            Fundamental networking architecture, OSI &amp; TCP/IP models, IP addressing and subnetting, packet routing,
+            and network hardware configurations.
           </p>
           <div class="cert-footer-actions">
-            <a href="https://www.credly.com/badges/646e0ba1-73a5-4c88-828b-155bb29ce341/public_url" target="_blank" rel="noopener" class="btn-verify credly">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <a href="https://www.credly.com/badges/646e0ba1-73a5-4c88-828b-155bb29ce341/public_url" target="_blank"
+              rel="noopener" class="btn-verify credly">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
               Verify on Credly
             </a>
-            <button class="btn-verify" onclick="openImageModal('assets/Certs/networking-basics.png', 'Cisco Networking Basics')">
+            <button class="btn-verify"
+              onclick="openImageModal('assets/Certs/networking-basics.png', 'Cisco Networking Basics')">
               View Badge
             </button>
           </div>
@@ -2866,54 +3278,67 @@
           Anthropic Claude Academy Certifications
         </h3>
         <p style="font-size:14px; color:var(--text-muted); margin-bottom: 20px;">
-          Completed 6 specialized certifications in frontier AI systems, developer tooling, and API integration. Click any certificate to view the official PDF document.
+          Completed 6 specialized certifications in frontier AI systems, developer tooling, and API integration. Click
+          any certificate to view the official PDF document.
         </p>
 
         <div class="claude-grid">
-          <div class="claude-card" onclick="openPdfModal('assets/Certs/claude certs/certificate-MCP.pdf', 'Anthropic — Model Context Protocol (MCP)')">
+          <div class="claude-card"
+            onclick="openPdfModal('assets/Certs/claude certs/certificate-MCP.pdf', 'Anthropic — Model Context Protocol (MCP)')">
             <div>
               <div class="claude-title">Model Context Protocol (MCP)</div>
-              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF &rarr;</span>
+              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF
+                &rarr;</span>
             </div>
             <div class="claude-icon-wrap">📄</div>
           </div>
 
-          <div class="claude-card" onclick="openPdfModal('assets/Certs/claude certs/certificate-claude_api.pdf', 'Anthropic — Building with the Claude API')">
+          <div class="claude-card"
+            onclick="openPdfModal('assets/Certs/claude certs/certificate-claude_api.pdf', 'Anthropic — Building with the Claude API')">
             <div>
               <div class="claude-title">Building with Claude API</div>
-              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF &rarr;</span>
+              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF
+                &rarr;</span>
             </div>
             <div class="claude-icon-wrap">📄</div>
           </div>
 
-          <div class="claude-card" onclick="openPdfModal('assets/Certs/claude certs/certificate-CC_in_action.pdf', 'Anthropic — Claude Code in Action')">
+          <div class="claude-card"
+            onclick="openPdfModal('assets/Certs/claude certs/certificate-CC_in_action.pdf', 'Anthropic — Claude Code in Action')">
             <div>
               <div class="claude-title">Claude Code in Action</div>
-              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF &rarr;</span>
+              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF
+                &rarr;</span>
             </div>
             <div class="claude-icon-wrap">📄</div>
           </div>
 
-          <div class="claude-card" onclick="openPdfModal('assets/Certs/claude certs/certificate-aifluency.pdf', 'Anthropic — AI Fluency: Framework & Foundations')">
+          <div class="claude-card"
+            onclick="openPdfModal('assets/Certs/claude certs/certificate-aifluency.pdf', 'Anthropic — AI Fluency: Framework & Foundations')">
             <div>
               <div class="claude-title">AI Fluency: Frameworks</div>
-              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF &rarr;</span>
+              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF
+                &rarr;</span>
             </div>
             <div class="claude-icon-wrap">📄</div>
           </div>
 
-          <div class="claude-card" onclick="openPdfModal('assets/Certs/claude certs/certificate-claude cowork.pdf', 'Anthropic — Introduction to Claude Cowork')">
+          <div class="claude-card"
+            onclick="openPdfModal('assets/Certs/claude certs/certificate-claude cowork.pdf', 'Anthropic — Introduction to Claude Cowork')">
             <div>
               <div class="claude-title">Intro to Claude Cowork</div>
-              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF &rarr;</span>
+              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF
+                &rarr;</span>
             </div>
             <div class="claude-icon-wrap">📄</div>
           </div>
 
-          <div class="claude-card" onclick="openPdfModal('assets/Certs/claude certs/certificate-claude101.pdf', 'Anthropic — Claude 101')">
+          <div class="claude-card"
+            onclick="openPdfModal('assets/Certs/claude certs/certificate-claude101.pdf', 'Anthropic — Claude 101')">
             <div>
               <div class="claude-title">Claude 101</div>
-              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF &rarr;</span>
+              <span style="font-size:11px; color:var(--coral); font-weight:600;">Anthropic Academy &bull; View PDF
+                &rarr;</span>
             </div>
             <div class="claude-icon-wrap">📄</div>
           </div>
@@ -2921,10 +3346,12 @@
 
         <!-- Additional ML Training -->
         <div style="margin-top:20px;">
-          <div class="claude-card" style="max-width:420px;" onclick="openPdfModal('assets/Certs/Udemy_machine_learning.pdf', 'Udemy — Machine Learning A-Z (AWS & Python)')">
+          <div class="claude-card" style="max-width:420px;"
+            onclick="openPdfModal('assets/Certs/Udemy_machine_learning.pdf', 'Udemy — Machine Learning A-Z (AWS & Python)')">
             <div>
               <div class="claude-title">Machine Learning A-Z (ML, DL, AI with AWS)</div>
-              <span style="font-size:11px; color:var(--coral); font-weight:600;">Udemy Certified &bull; View Certificate PDF &rarr;</span>
+              <span style="font-size:11px; color:var(--coral); font-weight:600;">Udemy Certified &bull; View Certificate
+                PDF &rarr;</span>
             </div>
             <div class="claude-icon-wrap">🎓</div>
           </div>
@@ -2938,7 +3365,7 @@
   <!-- PROFESSIONAL EXPERIENCE & EDUCATION SECTION -->
   <section id="experience">
     <div class="container">
-      
+
       <div class="section-header">
         <div class="section-eyebrow">Work History &amp; Academics</div>
         <h2 class="section-title">Professional Experience</h2>
@@ -2955,22 +3382,30 @@
           <div class="timeline-date-badge">August 2025 – August 2026 &bull; Rajkot, India</div>
           <h3 class="timeline-role">DevSecOps Engineer</h3>
           <div class="timeline-company">DataElicit Solutions</div>
-          
+
           <ul class="timeline-bullets">
             <li>
-              <strong>Splunk / SIEM &amp; Observability:</strong> Operated and supported enterprise Splunk infrastructure across AWS-hosted environments covering forwarders, indexers, search heads, and deployment servers; monitored client Splunk environments.
+              <strong>Splunk / SIEM &amp; Observability:</strong> Operated and supported enterprise Splunk
+              infrastructure across AWS-hosted environments covering forwarders, indexers, search heads, and deployment
+              servers; monitored client Splunk environments.
             </li>
             <li>
-              <strong>Custom Ingestion Modules:</strong> Developed custom Splunk add-ons and modular inputs in Python for AWS data ingestion and live Tableau add-on ingestion workflows for clients.
+              <strong>Custom Ingestion Modules:</strong> Developed custom Splunk add-ons and modular inputs in Python
+              for AWS data ingestion and live Tableau add-on ingestion workflows for clients.
             </li>
             <li>
-              <strong>Scale Testing &amp; Monitoring:</strong> Built custom Splunk dashboards and apps for security event monitoring; tested and validated HEC ingestion pipelines under high-scale workloads (~1,000,000 test events).
+              <strong>Scale Testing &amp; Monitoring:</strong> Built custom Splunk dashboards and apps for security
+              event monitoring; tested and validated HEC ingestion pipelines under high-scale workloads (~1,000,000 test
+              events).
             </li>
             <li>
-              <strong>Cloud &amp; Platform Infrastructure:</strong> Worked across AWS EC2, IAM, Billing, CloudWatch, CloudTrail, Lambda, and SageMaker. Supported backend web infrastructure, local Active Directory and LDAP connectivity, MongoDB, Cloudflare CDN, and Nginx.
+              <strong>Cloud &amp; Platform Infrastructure:</strong> Worked across AWS EC2, IAM, Billing, CloudWatch,
+              CloudTrail, Lambda, and SageMaker. Supported backend web infrastructure, local Active Directory and LDAP
+              connectivity, MongoDB, Cloudflare CDN, and Nginx.
             </li>
             <li>
-              <strong>DevOps &amp; CI/CD:</strong> Built Git-based automation and testing pipelines for PromptProtect, including automated workflow setup, test case design, and server connectivity validation.
+              <strong>DevOps &amp; CI/CD:</strong> Built Git-based automation and testing pipelines for PromptProtect,
+              including automated workflow setup, test case design, and server connectivity validation.
             </li>
           </ul>
         </div>
@@ -2981,13 +3416,15 @@
           <div class="timeline-date-badge">May 2024 – June 2024 &bull; Ahmedabad, India</div>
           <h3 class="timeline-role">Security Analyst Intern (VAPT Department)</h3>
           <div class="timeline-company">Tech Defence Labs Solution</div>
-          
+
           <ul class="timeline-bullets">
             <li>
-              Conducted vulnerability assessments and basic penetration testing activities utilizing industry tools including Nmap, Wireshark, and Burp Suite.
+              Conducted vulnerability assessments and basic penetration testing activities utilizing industry tools
+              including Nmap, Wireshark, and Burp Suite.
             </li>
             <li>
-              Analyzed network traffic packet flows and common security misconfigurations; applied structured VAPT methodologies and reconnaissance techniques.
+              Analyzed network traffic packet flows and common security misconfigurations; applied structured VAPT
+              methodologies and reconnaissance techniques.
             </li>
           </ul>
         </div>
@@ -2998,9 +3435,11 @@
           <div class="timeline-date-badge">September 2022 – 2026 &bull; Rajkot, India</div>
           <h3 class="timeline-role">B.Tech in Computer Science &amp; Engineering</h3>
           <div class="timeline-company">Darshan University &bull; CPI: 9.08 / 10.0</div>
-          
+
           <p style="font-size:14.5px; color:var(--text); line-height:1.6; margin-bottom: 14px;">
-            <strong>Core Foundations &amp; Learnings:</strong> Software Development, Full-Stack Web Engineering, Core Programming (Java, Python, C++, JavaScript), Object-Oriented Programming (OOP), Data Structures &amp; Algorithms (DSA), System Design, and Database Architecture.
+            <strong>Core Foundations &amp; Learnings:</strong> Software Development, Full-Stack Web Engineering, Core
+            Programming (Java, Python, C++, JavaScript), Object-Oriented Programming (OOP), Data Structures &amp;
+            Algorithms (DSA), System Design, and Database Architecture.
           </p>
           <div style="display:flex; flex-wrap:wrap; gap:8px;">
             <span class="skill-tag-item">Software Development</span>
@@ -3019,17 +3458,18 @@
   <!-- SKILLS & COMPETENCIES SECTION -->
   <section id="skills" style="background: var(--surface-subtle);">
     <div class="container">
-      
+
       <div class="section-header">
         <div class="section-eyebrow">Technical Mastery</div>
         <h2 class="section-title">Core Competencies</h2>
         <p class="section-subtitle">
-          Comprehensive stack across SIEM architectures, security frameworks, machine learning, and cloud infrastructure.
+          Comprehensive stack across SIEM architectures, security frameworks, machine learning, and cloud
+          infrastructure.
         </p>
       </div>
 
       <div class="skills-category-grid">
-        
+
         <div class="skill-block">
           <div class="skill-block-header">
             <div class="skill-icon-box">📊</div>
@@ -3145,7 +3585,8 @@
         <div>
           <div class="cp-title">Competitive Programming &amp; Problem Solving</div>
           <p class="cp-desc">
-            Passionate algorithmic problem solver with 200+ LeetCode problems solved, 4-star Java rating on HackerRank, active Codeforces participation, and 3rd Rank award at Darshan University Code Relay 2024.
+            Passionate algorithmic problem solver with 200+ LeetCode problems solved, 4-star Java rating on HackerRank,
+            active Codeforces participation, and 3rd Rank award at Darshan University Code Relay 2024.
           </p>
           <div class="cp-stats-row">
             <div class="cp-badge-item"><strong>200+</strong> Problems Solved (LeetCode)</div>
@@ -3156,7 +3597,10 @@
         </div>
         <div>
           <a href="https://leetcode.com/u/MalviHiten/" target="_blank" rel="noopener" class="btn-leetcode">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .666-1.794l3.76-4.026 5.09-5.457c.541-.541.541-1.417.003-1.958A1.37 1.37 0 0 0 13.483 0zm-2.88 7.283a1.391 1.391 0 0 0-1.377 1.399c0 .77.618 1.393 1.377 1.393h8.282c.759 0 1.376-.623 1.376-1.393 0-.77-.617-1.399-1.376-1.399h-8.282z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .666-1.794l3.76-4.026 5.09-5.457c.541-.541.541-1.417.003-1.958A1.37 1.37 0 0 0 13.483 0zm-2.88 7.283a1.391 1.391 0 0 0-1.377 1.399c0 .77.618 1.393 1.377 1.393h8.282c.759 0 1.376-.623 1.376-1.393 0-.77-.617-1.399-1.376-1.399h-8.282z" />
+            </svg>
             View LeetCode Profile &rarr;
           </a>
         </div>
@@ -3168,14 +3612,15 @@
   <!-- CONTACT & CONNECT SECTION -->
   <section id="contact">
     <div class="container">
-      
+
       <div class="contact-card-wrapper">
-        
+
         <div class="contact-info-col">
           <div class="section-eyebrow">Let's Connect</div>
           <h3>Let's build secure &amp; resilient systems together.</h3>
           <p class="contact-lead">
-            I am actively seeking Junior SOC / SIEM Analyst, DevSecOps, and Threat Detection opportunities where I can apply my Splunk, security engineering, and AI skills to protect mission-critical operations.
+            I am actively seeking SOC / SIEM Analyst, DevSecOps, and Threat Detection opportunities where I can
+            apply my Splunk, security engineering, and AI skills to protect mission-critical operations.
           </p>
 
           <div class="contact-channels">
@@ -3208,10 +3653,16 @@
         <div class="contact-action-col">
           <h4>Download Official Resume</h4>
           <p>
-            Get a comprehensive overview of my enterprise DevSecOps experience, certifications, and technical proficiencies.
+            Get a comprehensive overview of my enterprise DevSecOps experience, certifications, and technical
+            proficiencies.
           </p>
-          <a href="assets/Hiten_Resume_1_page_version.pdf" target="_blank" class="btn-primary" style="justify-content:center; margin-bottom:14px;">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <a href="assets/Hiten_Resume_1_page_version.pdf" target="_blank" class="btn-primary"
+            style="justify-content:center; margin-bottom:14px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
             Download 1-Page Resume (PDF)
           </a>
           <a href="assets/HitenResume.pdf" target="_blank" class="btn-secondary" style="justify-content:center;">
@@ -3229,7 +3680,7 @@
     <div class="container">
       <div class="footer-flex">
         <div>
-          <strong>Hiten Malvi</strong> &bull; Junior SOC / SIEM Analyst &bull; Splunk Core Certified Power User
+          <strong>Hiten Malvi</strong> &bull; SOC / SIEM Analyst &bull; Splunk Core Certified Power User
         </div>
         <ul class="footer-links">
           <li><a href="#about">About</a></li>
@@ -3268,7 +3719,7 @@
       const card = document.getElementById(cardId);
       if (!card) return;
       const isOpen = card.classList.contains('open');
-      
+
       // Toggle current card
       if (isOpen) {
         card.classList.remove('open');
@@ -3405,7 +3856,7 @@
       }
     }
 
-    document.addEventListener('keydown', function(e) {
+    document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && modal.classList.contains('active')) {
         closeModal();
       }
@@ -3418,22 +3869,22 @@
     const navLinks = document.querySelector('.nav-links');
 
     if (mobileMenuBtn && navLinks) {
-      mobileMenuBtn.addEventListener('click', function(e) {
+      mobileMenuBtn.addEventListener('click', function (e) {
         e.stopPropagation();
         mobileMenuBtn.classList.toggle('active');
         navLinks.classList.toggle('active');
       });
 
       // Close menu when clicking any nav link
-      navLinks.querySelectorAll('a').forEach(function(link) {
-        link.addEventListener('click', function() {
+      navLinks.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
           mobileMenuBtn.classList.remove('active');
           navLinks.classList.remove('active');
         });
       });
 
       // Close menu when clicking outside
-      document.addEventListener('click', function(e) {
+      document.addEventListener('click', function (e) {
         if (!navLinks.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
           mobileMenuBtn.classList.remove('active');
           navLinks.classList.remove('active');
@@ -3443,4 +3894,5 @@
   </script>
 
 </body>
+
 </html>
